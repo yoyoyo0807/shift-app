@@ -1,0 +1,14 @@
+スタッフID,名前,雇用区分,勤務優先,希望日数(昼),希望日数(夜),昼夜連続希望,昼デシャップ可,夜デシャップ可
+staff_aa0eef8e78,及川,社員,夜だけ入れる,0,6,False,False,False
+staff_8136b55628,湯屋,社員,どちらでも,4,4,True,False,False
+staff_b09f3dad17,綾乃,社員,昼だけ入れる,4,0,True,True,False
+staff_b6ccf8b43b,近藤,社員,昼だけ入れる,4,0,True,True,False
+staff_74a19a094a,佐藤,アルバイト,どちらでも,2,3,True,False,False
+staff_7c52064056,冨山,アルバイト,どちらでも,0,3,False,False,True
+staff_d2950ee0cf,天野,アルバイト,どちらでも,3,3,True,False,False
+staff_6eb80ba8c9,小林,アルバイト,どちらでも,2,2,True,False,True
+staff_8589d5ba79,小野,アルバイト,どちらでも,1,1,True,False,True
+staff_ccac1f2ca4,横田,アルバイト,どちらでも,1,1,True,False,True
+staff_1b9df5dad7,石森,アルバイト,どちらでも,2,3,True,True,True
+staff_d2c0c46b0d,秋吉,アルバイト,昼だけ入れる,2,0,False,True,False
+staff_f9b96cd0a1,箕浦,アルバイト,夜優先,0,5,False,False,True
